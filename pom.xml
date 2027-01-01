@@ -26,7 +26,7 @@
         <azure.messaging.servicebus.version>7.19.2</azure.messaging.servicebus.version>
         <azure.core.version>1.62.0</azure.core.version>
         <azure.core.http.netty.version>1.18.0</azure.core.http.netty.version>
-        <azure.identity.version>1.19.0</azure.identity.version>
+        <azure.identity.version>1.19.1</azure.identity.version>
         <jackson.core.version>2.23.1</jackson.core.version>
         <jackson.databind.version>2.23.1</jackson.databind.version>
         <netty.codec.dns.version>4.2.21.Final</netty.codec.dns.version>
